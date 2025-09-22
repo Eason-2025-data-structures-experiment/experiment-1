@@ -1,0 +1,6 @@
+{
+    "files.associations": {
+        "patient_list_h.h": "c",
+        "stdio.h": "c"
+    }
+}

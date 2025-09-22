@@ -1,0 +1,18 @@
+﻿  main1.c
+C:\Users\84972\source\repos\Project1\Project1\main1.c(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+C:\Users\84972\source\repos\Project1\Project1\PATIENT_LIST_H.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+  (编译源文件“main1.c”)
+  
+C:\Users\84972\source\repos\Project1\Project1\main1.c(38,57): warning C4474: printf: 格式字符串中传递的参数太多
+      C:\Users\84972\source\repos\Project1\Project1\main1.c(38,57):
+      占位符和其参数预计 0 可变参数，但提供的却是 1 参数
+  
+C:\Users\84972\source\repos\Project1\Project1\main1.c(39,57): warning C4474: printf: 格式字符串中传递的参数太多
+      C:\Users\84972\source\repos\Project1\Project1\main1.c(39,57):
+      占位符和其参数预计 0 可变参数，但提供的却是 1 参数
+  
+C:\Users\84972\source\repos\Project1\Project1\main1.c(40,57): warning C4474: printf: 格式字符串中传递的参数太多
+      C:\Users\84972\source\repos\Project1\Project1\main1.c(40,57):
+      占位符和其参数预计 0 可变参数，但提供的却是 1 参数
+  
+C:\Users\84972\source\repos\Project1\Project1\main1.c(70,1): error C4700: 使用了未初始化的局部变量“e”
